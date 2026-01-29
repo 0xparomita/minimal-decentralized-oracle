@@ -1,0 +1,8 @@
+{
+  "name": "minimal-decentralized-oracle",
+  "version": "1.0.0",
+  "description": "Custom on-chain price feed oracle",
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.0"
+  }
+}
